@@ -1,5 +1,5 @@
 # 💫 About Me:
-Estudiante de Ingeniería en Desarrollo de Software (TIDSM) | Java, SQL y redes | Enfocada en bases de datos, sistemas operativos y proyectos integradores con documentación clara.
+Estudiante de Ingeniería en Desarrollo de Software | Java, SQL y redes | Enfocada en bases de datos, sistemas operativos y proyectos integradores con documentación clara.
 
 
 ## 🌐 Socials:
